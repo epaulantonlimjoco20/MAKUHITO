@@ -1,0 +1,4 @@
+Generated with the built-in imagegen tool.
+
+Prompt:
+Use case: stylized-concept. Asset type: one transparent PNG food sprite for a cozy Unity pixel-art virtual pet game. Primary request: a small cream ceramic bowl with a dark brown stepped pixel outline, filled with golden rice balls and two bite-sized orange carrot pieces, one little moss-green leaf. Front-facing slight top-down view, compact centered single sprite. Pixel art drawn on a strict coarse 32x32 pixel grid and enlarged using nearest-neighbor, crisp solid square pixels, flat limited warm cream, brown, gold, orange and moss-green palette, subtle pixel shading. No creature, no text, no symbols, no drop shadow, no background, no white matte, no checkerboard. Transparent alpha around the food. Full object entirely in frame, tightly composed with only a little transparent padding. This is an edible snack prop, not a new character.
